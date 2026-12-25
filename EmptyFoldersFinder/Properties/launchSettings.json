@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EmptyFoldersFinder (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "EmptyFoldersFinder (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
